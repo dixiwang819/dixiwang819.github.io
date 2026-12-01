@@ -19,7 +19,7 @@ Research Interests: scientific computing, learning theory for deep learning, gen
 
 **Info for Spring26 MA30300 students:**  [lecture notes]({{ '/lecture-notes/' | relative_url }}),  [course calendar with handwritten homework](MA303_calendar.pdf).
 ### Latest: 
-- preprint: Nonlocal Mean-Field Control and Layer-Decoupled Training for Transformers (Nov 2026)
+- preprint: [Nonlocal Mean-Field Control and Layer-Decoupled Training for Transformers (Nov 2026)](https://arxiv.org/abs/2611.38475).
 - preprint: [In-Context Operator Learning on the Space of Probability Measures (Jan 2026)](https://arxiv.org/abs/2601.09979).
 
 
