@@ -24,7 +24,9 @@ Research Interests: scientific computing, learning theory for deep learning, gen
 
 
 ### Presentations:
-- Applied math seminar, Georgia Institute of Technology (Apr 2026)
+- SIAM MDS26 Minisymposium: Neural Operator and In-context Learning for Complex Systems (Nov 2026). 
+- CCAM seminar, Purdue University (Oct 2026).
+- Applied math seminar, Georgia Institute of Technology (Apr 2026).
 - minisymposium on “Foundation Models: From Theory to Practice” at the SIAM New York–New Jersey–Pennsylvania Section Meeting (Oct 2025).
 - minisymposium on "Approximation Theory and its Applications in Scientific Machine Learning," at SIAM Central States Section Meeting (Oct 2025).
 - PDE seminar, Purdue University (Sept 2024).
